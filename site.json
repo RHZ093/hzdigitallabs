@@ -50,6 +50,49 @@
           ]
         }
       }
+    },
+    {
+      "slug": "sudoku",
+      "android_package": "com.hzdigitallabs.sudoku",
+      "status": "coming_soon",
+      "icon": "assets/apps/sudoku.png",
+      "policy_source": "content/sudoku",
+      "policy_languages": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "it"
+      ],
+      "text": {
+        "en": {
+          "name": "Sudoku",
+          "tagline": "400 classic sudoku puzzles from Easy to Expert. Daily challenge, streaks, and it plays offline.",
+          "features": [
+            "Four levels with 100 puzzles each, every one with a single logical solution.",
+            "Pencil notes, undo, erase and highlights for the row, column, box and matching numbers.",
+            "A new timed sudoku every day, with streaks and coins.",
+            "Account levels, 18 achievements and saved hints for the toughest cells.",
+            "Offline, no sign-up: your progress stays on your phone.",
+            "In English, Spanish, Portuguese, French, German and Italian.",
+            "Free with ads, or remove them forever with a one-time purchase."
+          ]
+        },
+        "es": {
+          "name": "Sudoku",
+          "tagline": "400 sudokus clásicos de Fácil a Experto. Reto diario, rachas y se juega sin conexión.",
+          "features": [
+            "Cuatro niveles con 100 sudokus cada uno, todos con una única solución lógica.",
+            "Notas a lápiz, deshacer, borrar y resaltado de fila, columna, caja y números iguales.",
+            "Un sudoku nuevo contra el reloj cada día, con rachas y monedas.",
+            "Niveles de cuenta, 18 logros y pistas guardadas para las casillas más difíciles.",
+            "Sin conexión y sin registro: tu progreso se queda en tu teléfono.",
+            "En español, inglés, portugués, francés, alemán e italiano.",
+            "Gratis con anuncios, o quítalos para siempre con un pago único."
+          ]
+        }
+      }
     }
   ]
 }
