@@ -93,6 +93,47 @@
           ]
         }
       }
+    },
+    {
+      "slug": "recupera-mensajes",
+      "android_package": "com.hzdigitallabs.recuperamensajes",
+      "status": "coming_soon",
+      "icon": "assets/apps/recupera-mensajes.png",
+      "policy_source": "content/recupera-mensajes",
+      "policy_languages": [
+        "en",
+        "es"
+      ],
+      "text": {
+        "en": {
+          "name": "Recupera Mensajes",
+          "tagline": "Read messages even after the sender deletes them. Everything stays on your phone, encrypted.",
+          "features": [
+            "Keeps a private copy of the messages that arrive in your notifications, and tells you when one is deleted.",
+            "Saves photos, videos, voice notes and stickers before they disappear.",
+            "Works with WhatsApp, WhatsApp Business, Instagram and Messenger.",
+            "Imports the official chat exports from each app.",
+            "Encrypted database and files, with fingerprint or PIN lock.",
+            "Your messages never leave your phone: no account, no servers.",
+            "All features are free with ads; a subscription removes them.",
+            "Not affiliated with WhatsApp or Meta."
+          ]
+        },
+        "es": {
+          "name": "Recupera Mensajes",
+          "tagline": "Lee los mensajes aunque el remitente los elimine. Todo se queda en tu teléfono, cifrado.",
+          "features": [
+            "Guarda una copia privada de los mensajes que llegan en tus notificaciones y te avisa cuando alguien borra uno.",
+            "Guarda fotos, videos, notas de voz y stickers antes de que desaparezcan.",
+            "Compatible con WhatsApp, WhatsApp Business, Instagram y Messenger.",
+            "Importa las exportaciones oficiales de chats de cada app.",
+            "Base de datos y archivos cifrados, con bloqueo por huella o PIN.",
+            "Tus mensajes nunca salen de tu teléfono: sin cuenta ni servidores.",
+            "Todas las funciones son gratis con anuncios; una suscripción los quita.",
+            "No está afiliada a WhatsApp ni a Meta."
+          ]
+        }
+      }
     }
   ]
 }

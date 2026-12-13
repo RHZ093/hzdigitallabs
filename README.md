@@ -11,6 +11,7 @@ apps playstore/
 ├── hzdigitallabs-web/   esta web (un repositorio)
 ├── 1/                   Sopa de Letras (su propio repositorio)
 ├── sudoku/              Sudoku (su propio repositorio)
+├── Recovery/            Recupera Mensajes (su propio repositorio)
 └── <siguiente-app>/     cada app nueva, su propio repositorio
 ```
 
