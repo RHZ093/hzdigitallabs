@@ -13,7 +13,7 @@
       "android_package": "com.hzdigitallabs.sopadeletras",
       "status": "coming_soon",
       "icon": "assets/apps/sopa-de-letras.png",
-      "policy_source": "../1/store",
+      "policy_source": "content/sopa-de-letras",
       "policy_languages": [
         "en",
         "es",

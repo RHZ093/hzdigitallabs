@@ -1,19 +1,33 @@
 # hzdigitallabs.com
 
+Web universal de todas las apps de HZ Digital Labs. Es independiente del
+código de las apps: cada app vive en su propia carpeta y solo se enlaza con la
+web por su URL de política de privacidad
+(`https://hzdigitallabs.com/apps/<slug>/privacy/<idioma>`) y por compartir el
+mismo `app-ads.txt`.
+
+```
+apps playstore/
+├── hzdigitallabs-web/   esta web (un repositorio)
+├── 1/                   Sopa de Letras (su propio repositorio)
+└── <siguiente-app>/     cada app nueva, su propio repositorio
+```
+
 Web de HZ Digital Labs: inicio, una página por app, soporte, políticas de
 privacidad, `app-ads.txt` (AdMob) y `ads.txt` (AdSense). Es una web estática:
 `build.py` la genera en `docs/` y GitHub Pages la sirve.
 
 ## Cambiar algo
 
-1. Edita `site.json` (textos, apps, correo, AdSense) o las políticas de la app
-   (`../1/store/privacy-policy-*.md`).
+1. Edita `site.json` (textos, apps, correo, AdSense) o las políticas
+   (`content/<app>/privacy-policy-<idioma>.md`).
 2. `python build.py`
 3. Haz commit y push: GitHub Pages publica `docs/` en un minuto.
 
 ## Añadir una app
 
-1. Copia su ícono de 256 px a `assets/apps/<slug>.png`.
+1. Copia su ícono de 256 px a `assets/apps/<slug>.png` y sus políticas a
+   `content/<slug>/privacy-policy-<idioma>.md`.
 2. Añade una entrada en `apps` de `site.json` (slug, paquete, textos en `en`
    y `es`, carpeta con sus políticas).
 3. En la app, usa como URL de la política

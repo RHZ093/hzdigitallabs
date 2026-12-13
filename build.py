@@ -3,10 +3,10 @@
     python build.py
 
 Everything the site shows comes from site.json; each app's privacy policies
-come from the Markdown files in its policy_source folder
-(privacy-policy-<code>.md). Run this again after changing either, then commit
-docs/. To add an app: copy its 256 px icon into assets/apps/, add an entry to
-"apps" in site.json and run the build.
+come from content/<slug>/privacy-policy-<code>.md. The website owns them, so
+it builds without any app's code next to it. Run this again after changing either, then commit
+docs/. To add an app: copy its 256 px icon into assets/apps/, its policies into
+content/<slug>/, add an entry to "apps" in site.json and run the build.
 """
 
 from __future__ import annotations
