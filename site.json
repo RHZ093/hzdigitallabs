@@ -95,6 +95,51 @@
       }
     },
     {
+      "slug": "crucigrama",
+      "android_package": "com.hzdigitallabs.crucigrama",
+      "status": "coming_soon",
+      "icon": "assets/apps/crucigrama.png",
+      "policy_source": "content/crucigrama",
+      "policy_languages": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "it"
+      ],
+      "text": {
+        "en": {
+          "name": "Crossword",
+          "tagline": "400 crosswords from Easy to Expert with general knowledge clues. Daily challenge, streaks, and it plays offline.",
+          "features": [
+            "Four levels with 100 crosswords each, from small grids with helper letters to 13×13 grids with no free letters.",
+            "Clear general knowledge clues: animals, food, nature, geography, science and more.",
+            "A built-in keyboard for each language, and the clue always in view.",
+            "A new timed crossword every day, with streaks and coins.",
+            "Account levels, 18 achievements and saved hints for the toughest words.",
+            "Offline, no sign-up: your progress stays on your phone.",
+            "In English, Spanish, Portuguese, French, German and Italian, each with its own crosswords.",
+            "Free with ads, or remove them forever with a one-time purchase."
+          ]
+        },
+        "es": {
+          "name": "Crucigrama",
+          "tagline": "400 crucigramas de Fácil a Experto con pistas de cultura general. Reto diario, rachas y se juega sin conexión.",
+          "features": [
+            "Cuatro niveles con 100 crucigramas cada uno, desde cuadrículas pequeñas con letras de ayuda hasta 13×13 sin ninguna letra de regalo.",
+            "Pistas claras de cultura general: animales, comida, naturaleza, geografía, ciencia y más.",
+            "Un teclado propio para cada idioma, con la Ñ, y la pista siempre a la vista.",
+            "Un crucigrama nuevo contra el reloj cada día, con rachas y monedas.",
+            "Niveles de cuenta, 18 logros y pistas guardadas para las palabras más difíciles.",
+            "Sin conexión y sin registro: tu progreso se queda en tu teléfono.",
+            "En español, inglés, portugués, francés, alemán e italiano, cada uno con sus propios crucigramas.",
+            "Gratis con anuncios, o quítalos para siempre con un pago único."
+          ]
+        }
+      }
+    },
+    {
       "slug": "recupera-mensajes",
       "android_package": "com.hzdigitallabs.recuperamensajes",
       "status": "coming_soon",
