@@ -147,11 +147,15 @@
       "policy_source": "content/recupera-mensajes",
       "policy_languages": [
         "en",
-        "es"
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "it"
       ],
       "text": {
         "en": {
-          "name": "Recupera Mensajes",
+          "name": "Message Recovery",
           "tagline": "Read messages even after the sender deletes them. Everything stays on your phone, encrypted.",
           "features": [
             "Keeps a private copy of the messages that arrive in your notifications, and tells you when one is deleted.",
@@ -160,6 +164,7 @@
             "Imports the official chat exports from each app.",
             "Encrypted database and files, with fingerprint or PIN lock.",
             "Your messages never leave your phone: no account, no servers.",
+            "In English, Spanish, Portuguese, French, German and Italian.",
             "All features are free with ads; a subscription removes them.",
             "Not affiliated with WhatsApp or Meta."
           ]
@@ -174,6 +179,7 @@
             "Importa las exportaciones oficiales de chats de cada app.",
             "Base de datos y archivos cifrados, con bloqueo por huella o PIN.",
             "Tus mensajes nunca salen de tu teléfono: sin cuenta ni servidores.",
+            "En español, inglés, portugués, francés, alemán e italiano.",
             "Todas las funciones son gratis con anuncios; una suscripción los quita.",
             "No está afiliada a WhatsApp ni a Meta."
           ]

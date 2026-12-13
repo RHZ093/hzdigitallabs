@@ -1,9 +1,9 @@
-# Privacy Policy: Recupera Mensajes
+# Privacy Policy: Message Recovery
 
 **Developer:** HZ Digital Labs (hzdigitallabs.com)
 **Effective date:** December 13, 2026
 
-This policy explains what data the **Recupera Mensajes** (Message Recovery) app for Android handles, and why.
+This policy explains what data the **Message Recovery** (Recupera Mensajes) app for Android handles, and why.
 
 ## Summary
 
@@ -79,7 +79,7 @@ The app is intended for people **aged 13 and over** and is not directed at child
 
 ## 9. Affiliation
 
-Recupera Mensajes is an independent app by HZ Digital Labs. It is not affiliated with, associated with or endorsed by WhatsApp LLC, Meta Platforms, Inc. or any other app mentioned. All trademarks belong to their respective owners.
+Message Recovery is an independent app by HZ Digital Labs. It is not affiliated with, associated with or endorsed by WhatsApp LLC, Meta Platforms, Inc. or any other app mentioned. All trademarks belong to their respective owners.
 
 ## 10. Changes to this policy
 
