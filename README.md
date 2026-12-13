@@ -24,6 +24,11 @@ privacidad, `app-ads.txt` (AdMob) y `ads.txt` (AdSense). Es una web estática:
 2. `python build.py`
 3. Haz commit y push: GitHub Pages publica `docs/` en un minuto.
 
+## Archivos en la raíz
+
+Lo que pongas en `static/` se publica tal cual en la raíz del dominio (por
+ejemplo, el archivo de verificación de Google Search Console).
+
 ## Añadir una app
 
 1. Copia su ícono de 256 px a `assets/apps/<slug>.png` y sus políticas a

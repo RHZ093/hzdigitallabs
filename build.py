@@ -534,6 +534,8 @@ def main() -> int:
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     shutil.copytree(ROOT / "assets", OUTPUT / "assets")
+    # Files served as-is at the site root, such as search engine verification.
+    shutil.copytree(ROOT / "static", OUTPUT, dirs_exist_ok=True)
 
     problems: list[str] = []
     paths: list[str] = []
