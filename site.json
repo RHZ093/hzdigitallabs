@@ -1,0 +1,55 @@
+{
+  "domain": "hzdigitallabs.com",
+  "studio": "HZ Digital Labs",
+  "support_email": "support@hzdigitallabs.com",
+  "admob_publisher_id": "pub-8654835645882272",
+  "adsense": {
+    "enabled": true,
+    "client": "ca-pub-8654835645882272"
+  },
+  "apps": [
+    {
+      "slug": "sopa-de-letras",
+      "android_package": "com.hzdigitallabs.sopadeletras",
+      "status": "coming_soon",
+      "icon": "assets/apps/sopa-de-letras.png",
+      "policy_source": "../1/store",
+      "policy_languages": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "it"
+      ],
+      "text": {
+        "en": {
+          "name": "Word Search",
+          "tagline": "3,000+ word search puzzles in 15 themes. Daily challenge, streaks, and it plays offline.",
+          "features": [
+            "15 themes with 200 puzzles each: animals, food, countries, sports, space and more.",
+            "Four difficulty levels, from 8×8 boards to 14×14 with diagonal and backwards words.",
+            "A new timed challenge every day, with streaks and coins.",
+            "Account levels, 18 achievements and saved hints for the toughest words.",
+            "Offline, no sign-up: your progress stays on your phone.",
+            "In English, Spanish, Portuguese, French, German and Italian.",
+            "Free with ads, or remove them forever with a one-time purchase."
+          ]
+        },
+        "es": {
+          "name": "Sopa de Letras",
+          "tagline": "Más de 3.000 sopas de letras en 15 temas. Reto diario, rachas y se juega sin conexión.",
+          "features": [
+            "15 temas con 200 juegos cada uno: animales, comida, países, deportes, espacio y más.",
+            "Cuatro niveles de dificultad, desde tableros de 8×8 hasta 14×14 con palabras en diagonal y al revés.",
+            "Un reto nuevo contra el reloj cada día, con rachas y monedas.",
+            "Niveles de cuenta, 18 logros y pistas guardadas para las palabras más difíciles.",
+            "Sin conexión y sin registro: tu progreso se queda en tu teléfono.",
+            "En español, inglés, portugués, francés, alemán e italiano.",
+            "Gratis con anuncios, o quítalos para siempre con un pago único."
+          ]
+        }
+      }
+    }
+  ]
+}

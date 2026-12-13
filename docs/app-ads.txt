@@ -1,0 +1,4 @@
+# app-ads.txt for every app published by HZ Digital Labs.
+# One line per ad network. f08c47fec0942fa0 is Google's certification
+# authority ID: keep it.
+google.com, pub-8654835645882272, DIRECT, f08c47fec0942fa0

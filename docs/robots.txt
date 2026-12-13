@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hzdigitallabs.com/sitemap.xml
